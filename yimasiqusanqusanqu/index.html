@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一码四区三区三区_智慧园区通行管理方案_数字园区一码通服务平台</title>
+<meta name="description" content="一码四区三区三区是面向多园区协同的智慧通行管理方案，通过统一数字码打通四区与三区门禁、停车、访客、能耗等场景，实现一码通行、权限分级与数据可视。">
+<meta name="keywords" content="一码四区三区三区,智慧园区,一码通行,园区门禁,数字园区,访客管理">
+<meta name="author" content="一码四区三区三区数字通行中心">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yima-siqusanqu.example.com/">
+<meta property="og:title" content="一码四区三区三区_智慧园区通行管理方案">
+<meta property="og:description" content="统一数字码打通四区与三区门禁、停车、访客与能耗场景，实现一码通行与权限分级管理。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123d5c;
+  --brand-soft:#e6f0f7;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e4;
+  --ink:#1b2733;
+  --ink-soft:#4a5b6a;
+  --line:#d5e0e8;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,61,92,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .2s}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.section{padding:64px 0}
+.section-title{font-size:1.7rem;line-height:1.4;color:var(--brand-deep);margin-bottom:.6rem;letter-spacing:.5px}
+.section-sub{color:var(--ink-soft);font-size:.97rem;margin-bottom:2rem;max-width:760px}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);background:var(--accent-soft);padding:.25rem .75rem;border-radius:99px;margin-bottom:.9rem}
+
+/* 顶部导航 */
+header.site-head{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;flex:0 0 auto}
+nav.main-nav ul{display:flex;gap:1.4rem;list-style:none}
+nav.main-nav a{font-size:.94rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent)}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);border-radius:9px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,#eaf3fa 0%,#f6fafc 55%,#fdf5ec 100%);padding:66px 0 58px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.32;color:var(--brand-deep);letter-spacing:.5px}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{margin-top:1rem;color:var(--ink-soft);font-size:1.02rem;max-width:580px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:99px;font-size:.95rem;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,95,139,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem .8rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.hero-stats span{font-size:.8rem;color:var(--ink-soft)}
+
+/* 通用卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4e4}
+.card h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.5rem}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+.card .tag{display:inline-block;margin-top:.9rem;font-size:.75rem;color:var(--brand);background:var(--brand-soft);border-radius:99px;padding:.15rem .7rem}
+.icon-box{width:46px;height:46px;border-radius:12px;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand);font-weight:700;margin-bottom:.9rem}
+
+/* 解决方案（标签筛选） */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:99px;padding:.45rem 1.1rem;font-size:.87rem;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.solution-item.hide{display:none}
+
+/* 场景流程 */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.flow-step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative}
+.flow-step::before{counter-increment:step;content:"0" counter(step);position:absolute;top:-14px;left:1.2rem;background:var(--accent);color:#fff;font-size:.75rem;font-weight:700;padding:.15rem .6rem;border-radius:99px;letter-spacing:1px}
+.flow-step h3{font-size:1rem;margin:.5rem 0 .4rem;color:var(--brand-deep)}
+.flow-step p{font-size:.88rem;color:var(--ink-soft)}
+
+/* 数据/资讯列表 */
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.4rem;display:flex;gap:1.1rem;align-items:flex-start;transition:box-shadow .2s,border-color .2s}
+.news-item:hover{box-shadow:var(--shadow);border-color:#bcd4e4}
+.news-date{flex:0 0 auto;text-align:center;background:var(--brand-soft);color:var(--brand);border-radius:10px;padding:.5rem .7rem;min-width:62px}
+.news-date strong{display:block;font-size:1.15rem;line-height:1.2}
+.news-date span{font-size:.72rem}
+.news-body h3{font-size:1rem;margin-bottom:.25rem;color:var(--brand-deep)}
+.news-body p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 互动点赞收藏 */
+.news-foot{display:flex;gap:1.2rem;margin-top:.7rem;font-size:.85rem;flex-wrap:wrap}
+.act-btn{background:none;border:none;color:var(--ink-soft);cursor:pointer;font-size:.85rem;display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .4rem;border-radius:6px;transition:color .2s,background .2s}
+.act-btn:hover{color:var(--brand);background:var(--brand-soft)}
+.act-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act-btn.on{color:var(--accent);font-weight:600}
+
+/* 搜索 */
+.search-wrap{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-wrap input{flex:1 1 260px;padding:.65rem 1rem;border:1px solid var(--line);border-radius:99px;font-size:.92rem;background:#fff;color:var(--ink)}
+.search-wrap input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.search-tip{font-size:.83rem;color:var(--ink-soft);margin-bottom:.6rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .plus{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem}
+.faq-a p{padding:.2rem 0 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* 图片内容区 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.split h2{font-size:1.5rem;color:var(--brand-deep);margin-bottom:.8rem}
+.split p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.7rem}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,var(--brand-deep),var(--brand));border-radius:22px;padding:3rem 2rem;text-align:center;color:#fff}
+.cta h2{font-size:1.6rem;margin-bottom:.7rem}
+.cta p{color:#dbe9f3;max-width:620px;margin:0 auto 1.6rem;font-size:.95rem}
+
+/* 页脚 */
+footer.site-foot{background:#0f2f45;color:#b9cbda;padding:52px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer ul{list-style:none}
+footer li{margin-bottom:.45rem;font-size:.87rem}
+footer a{color:#b9cbda}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:2.2rem;padding-top:1.2rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & 回到顶部 */
+#toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%) translateY(20px);background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:99px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toTop{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(31,95,139,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:100}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-deep)}
+#toTop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(15,47,69,.55);display:none;place-items:center;z-index:150;padding:1.2rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal h3{color:var(--brand-deep);margin-bottom:.7rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.6rem}
+.modal .close-btn{margin-top:1rem;background:var(--brand);color:#fff;border:none;border-radius:99px;padding:.55rem 1.4rem;cursor:pointer;font-size:.9rem}
+.modal .close-btn:hover{background:var(--brand-deep)}
+.modal .close-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .section{padding:48px 0}
+  .nav-toggle{display:inline-block}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(18,61,92,.10);display:none;padding:.6rem 4%}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav li:last-child{border-bottom:none}
+  nav.main-nav a{display:block;padding:.8rem 0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .grid-3,.grid-2,.flow{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .news-item{flex-direction:column;gap:.7rem}
+  .hero{padding:44px 0 40px}
+  body{font-size:15.5px}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:2.2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="一码四区三区三区首页">
+      <span class="mark" aria-hidden="true">码</span>
+      一码四区三区三区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">方案概览</a></li>
+        <li><a href="#solution">核心能力</a></li>
+        <li><a href="#flow">通行流程</a></li>
+        <li><a href="#scene">园区场景</a></li>
+        <li><a href="#news">园区动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">智慧园区 · 统一通行</span>
+        <h1 id="heroTitle">一码四区三区三区：<br>让<span>一码通行</span>贯穿四区与三区的每个出入口</h1>
+        <p class="lead">面向多园区协同运营的智慧通行管理方案，用一个数字身份码打通四区与三区的门禁、停车、访客、电梯与能耗场景。人员权限分级可控，通行数据实时可视，让园区管理从“多点登记”走向“一码贯通”。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solution">了解核心能力</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问答</a>
+        </div>
+        <div class="hero-stats" aria-label="方案关键数据">
+          <div><strong>4+3</strong><span>四区与三区联动</span></div>
+          <div><strong>98.6%</strong><span>一码核验通过率</span></div>
+          <div><strong>7×24</strong><span>通行数据在线</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="一码四区三区三区方案中的现代园区楼宇与出入口场景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 方案概览 -->
+  <section class="section" id="overview" aria-labelledby="ovTitle">
+    <div class="container">
+      <span class="eyebrow">方案概览</span>
+      <h2 class="section-title" id="ovTitle">一码四区三区三区是什么</h2>
+      <p class="section-sub">一码四区三区三区并不是一个简单的门禁升级，而是一套围绕“人、码、区、权”四个维度组织起来的通行治理框架。它把四区与三区视作同一运营主体下的协同园区，以统一的数字码作为身份载体，让不同区域之间的通行规则、权限时效与数据口径保持一致。</p>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">码</div>
+          <h3>统一身份码</h3>
+          <p>员工、访客、外包与车辆共享一套编码规则，一码四区三区三区的数字码可承载身份、权限与时效信息，避免多系统重复登记。</p>
+          <span class="tag">身份贯通</span>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">区</div>
+          <h3>分区权限模型</h3>
+          <p>四区与三区按楼栋、楼层、时段设置差异化权限，跨区通行自动校验，既保证便利，也守住安全边界。</p>
+          <span class="tag">分级授权</span>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">数</div>
+          <h3>通行数据可视</h3>
+          <p>进出记录、异常拦截、访客轨迹汇聚成可视化看板，一码四区三区三区的运营团队可按日、周、月输出通行分析。</p>
+          <span class="tag">数据在线</span>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:1.8rem">
+        <figure style="border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="一码四区三区三区园区办公空间与通行闸机布局" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h3 style="color:var(--brand-deep);font-size:1.2rem;margin-bottom:.7rem">从“各自为政”到“一码统筹”</h3>
+          <p style="color:var(--ink-soft);font-size:.95rem;margin-bottom:.7rem">在传统多园区管理里，四区与三区往往各自部署门禁系统，卡片不通用、访客要重复登记、权限到期靠人工清理。一码四区三区三区把这些断点连接起来：一次授权，多区通行；一次到期，全网同步失效。</p>
+          <p style="color:var(--ink-soft);font-size:.95rem;margin-bottom:.7rem">方案同时保留各区的管理自主权，运营方可在统一底座上为四区与三区设置独立策略，实现“统一标准、分区分治”。这也是一码四区三区三区在多园区组织中落地性较强的关键原因。</p>
+          <a class="btn btn-ghost" href="#solution">继续查看核心能力</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心能力（标签筛选） -->
+  <section class="section" id="solution" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="soTitle">
+    <div class="container">
+      <span class="eyebrow">核心能力</span>
+      <h2 class="section-title" id="soTitle">一码四区三区三区的六大能力模块</h2>
+      <p class="section-sub">按主题筛选能力模块，快速定位与四区、三区通行相关的功能点。每个模块均可独立部署，也可组合成一码四区三区三区的完整通行底座。</p>
+
+      <div class="filter-bar" role="group" aria-label="能力模块筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="access" aria-pressed="false">门禁通行</button>
+        <button class="chip" data-filter="visitor" aria-pressed="false">访客管理</button>
+        <button class="chip" data-filter="parking" aria-pressed="false">车辆停车</button>
+        <button class="chip" data-filter="energy" aria-pressed="false">能耗联动</button>
+      </div>
+
+      <div class="grid-3" id="solutionGrid">
+        <article class="card solution-item" data-cat="access">
+          <h3>四区门禁一码核验</h3>
+          <p>四区办公楼宇的出入口闸机支持数字码、人脸与卡片多模态核验，员工凭一码四区三区三区的统一码即可快速通行，平均核验耗时控制在 1.2 秒以内。</p>
+          <span class="tag">门禁通行</span>
+        </article>
+        <article class="card solution-item" data-cat="access">
+          <h3>三区时段权限</h3>
+          <p>三区实验室与仓储区域按工作日、节假日、夜间三个时段配置权限，跨时段通行自动触发二次确认，降低非授权时段进入风险。</p>
+          <span class="tag">门禁通行</span>
+        </article>
+        <article class="card solution-item" data-cat="visitor">
+          <h3>访客一码邀请</h3>
+          <p>接待人可在后台生成限时访客码，访客持码即可通过四区与三区的指定通道，无需现场二次登记，离场后码自动失效。</p>
+          <span class="tag">访客管理</span>
+        </article>
+        <article class="card solution-item" data-cat="visitor">
+          <h3>跨区访客轨迹</h3>
+          <p>访客在四区与三区之间的通行记录自动串联，形成完整轨迹链，便于运营方回溯与安全审计，也让接待流程更透明。</p>
+          <span class="tag">访客管理</span>
+        </article>
+        <article class="card solution-item" data-cat="parking">
+          <h3>车辆与人员码绑定</h3>
+          <p>员工车辆与个人码绑定，四区地库与三区地面停车场统一识别，一码四区三区三区的停车权益按职级与区域自动匹配。</p>
+          <span class="tag">车辆停车</span>
+        </article>
+        <article class="card solution-item" data-cat="energy">
+          <h3>通行联动能耗</h3>
+          <p>基于通行数据自动调节四区与三区公共区域照明与空调，无人时段温和节能，有人通行前提前唤醒，兼顾体验与能耗。</p>
+          <span class="tag">能耗联动</span>
+        </article>
+      </div>
+      <p class="search-tip" id="filterTip" aria-live="polite" style="margin-top:1.2rem">当前展示全部 6 个能力模块。</p>
+    </div>
+  </section>
+
+  <!-- 通行流程 -->
+  <section class="section" id="flow" aria-labelledby="flTitle">
+    <div class="container">
+      <span class="eyebrow">通行流程</span>
+      <h2 class="section-title" id="flTitle">一码四区三区三区的四步通行闭环</h2>
+      <p class="section-sub">从授权到核验再到数据回流，一码四区三区三区把通行过程拆成四个可管理的节点，每个节点都留有运营干预空间。</p>
+      <div class="flow">
+        <article class="flow-step">
+          <h3>身份建档</h3>
+          <p>人员、访客与车辆在统一目录建档，生成唯一数字码，四区与三区的权限初始值由组织架构自动继承。</p>
+        </article>
+        <article class="flow-step">
+          <h3>权限配置</h3>
+          <p>按区域、楼栋、时段配置通行策略，支持批量授权与到期提醒，避免权限长期沉淀。</p>
+        </article>
+        <article class="flow-step">
+          <h3>现场核验</h3>
+          <p>闸机、道闸与电梯读头统一识别一码四区三区三区的数字码，异常情况实时提示并留痕。</p>
+        </article>
+        <article class="flow-step">
+          <h3>数据回流</h3>
+          <p>通行记录回流至运营看板，支持按区、按部门、按时段统计，为四区与三区的空间调度提供依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 园区场景 图文 -->
+  <section class="section" id="scene" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="scTitle">
+    <div class="container">
+      <span class="eyebrow">园区场景</span>
+      <h2 class="section-title" id="scTitle">四区与三区的典型使用场景</h2>
+      <p class="section-sub">同一套一码四区三区三区方案，在不同园区分区中呈现出不同的侧重点，下面三类场景最能体现方案价值。</p>
+
+      <div class="split" style="margin-bottom:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=70" alt="四区办公楼层员工使用一码四区三区三区数字码通行闸机" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h2 style="color:var(--brand-deep);font-size:1.35rem">四区：高频通勤的效率优先</h2>
+          <p>四区以办公与研发为主，早高峰通行压力集中。一码四区三区三区通过预校验与多通道并行，把单点核验时间压缩到秒级，避免排队拥堵。</p>
+          <p>同时，四区的会议室、共享工位与打印区可按码联动预约，员工不需要额外申请临时权限，通行与办公资源使用保持一致口径。</p>
+          <p style="color:var(--brand);font-weight:600">关键词落点：一码通行、四区门禁、办公园区效率。</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <h2 style="color:var(--brand-deep);font-size:1.35rem">三区：安全边界的精细管控</h2>
+          <p>三区通常包含实验室、仓储与设备间，安全要求更高。一码四区三区三区在三区启用更细的权限颗粒度，按房间、设备与操作时段授权。</p>
+          <p>当人员从四区跨入三区，系统自动校验其培训记录与资质状态，未满足条件时给出明确提示，既保证合规，也减少现场沟通成本。</p>
+          <p style="color:var(--brand);font-weight:600">关键词落点：三区权限、跨区校验、安全通行。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1581091870622-4b1f8c1e1d4f?auto=format&fit=crop&w=900&q=70" alt="三区实验室与设备区域采用一码四区三区三区权限分级管理" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+
+      <div class="grid-3" style="margin-top:2.4rem">
+        <article class="card">
+          <h3>访客接待动线</h3>
+          <p>访客从四区大堂进入，经一码四区三区三区的临时码前往三区会客室，全程无需纸质登记，接待方可在后台实时看到到达状态。</p>
+        </article>
+        <article class="card">
+          <h3>夜间值守场景</h3>
+          <p>夜间四区与三区合并值守，保安通过统一看板掌握两区通行请求，远程放行与人工核验可在一个界面完成。</p>
+        </article>
+        <article class="card">
+          <h3>应急疏散联动</h3>
+          <p>应急状态下，一码四区三区三区可临时提升闸机放行权限，同时记录人员去向，为疏散清点提供数据支撑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯与动态（搜索 + 点赞 + 收藏） -->
+  <section class="section" id="news" aria-labelledby="nwTitle">
+    <div class="container">
+      <span class="eyebrow">园区动态</span>
+      <h2 class="section-title" id="nwTitle">一码四区三区三区近期资讯</h2>
+      <p class="section-sub">围绕四区与三区的通行优化、权限调整与运营实践，持续更新方案落地进展。可在下方输入关键词快速过滤。</p>
+
+      <div class="search-wrap">
+        <input type="search" id="newsSearch" placeholder="搜索资讯，如：四区、访客、停车" aria-label="搜索园区资讯">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-tip" id="searchTip" aria-live="polite">共 4 条资讯，输入关键词可实时过滤。</p>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item">
+          <div class="news-date"><strong>12-01</strong><span>2026</span></div>
+          <div class="news-body">
+            <h3>四区早高峰通行效率提升 23%</h3>
+            <p>四区门禁完成一码四区三区三区统一核验升级后，早高峰平均排队时长由 4 分钟降至 3 分钟以内，跨区通勤员工的体验改善最为明显。</p>
+            <div class="news-foot">
+              <button class="act-btn like-btn" type="button">👍 点赞 <span class="like-num">36</span></button>
+              <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>11-24</strong><span>2026</span></div>
+          <div class="news-body">
+            <h3>三区实验室权限颗粒度细化到房间</h3>
+            <p>三区新增按房间与设备维度的权限配置，一码四区三区三区支持培训状态自动校验，未完成安全培训的人员将无法进入特定实验区域。</p>
+            <div class="news-foot">
+              <button class="act-btn like-btn" type="button">👍 点赞 <span class="like-num">28</span></button>
+              <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>11-15</strong><span>2026</span></div>
+          <div class="news-body">
+            <h3>访客一码邀请覆盖四区与三区会客室</h3>
+            <p>访客码与会客室预约打通，接待方生成邀请后，访客可凭码经四区大堂直达三区会客室，离场自动失效，减少纸质登记环节。</p>
+            <div class="news-foot">
+              <button class="act-btn like-btn" type="button">👍 点赞 <span class="like-num">41</span></button>
+              <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>11-06</strong><span>2026</span></div>
+          <div class="news-body">
+            <h3>车辆与人员码绑定后停车周转加快</h3>
+            <p>四区地库与三区地面停车场完成统一识别，员工车辆与一码四区三区三区数字码绑定，临时车与固定车的分流效率提升，通道拥堵明显下降。</p>
+            <div class="news-foot">
+              <button class="act-btn like-btn" type="button">👍 点赞 <span class="like-num">19</span></button>
+              <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据看点 -->
+  <section class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="dtTitle">
+    <div class="container">
+      <span class="eyebrow">数据看点</span>
+      <h2 class="section-title" id="dtTitle">一码四区三区三区的运营观察</h2>
+      <p class="section-sub">以下观察来自四区与三区近三个月的通行数据汇总，可作为园区通行治理的参考视角。</p>
+      <div class="grid-3">
+        <article class="card">
+          <h3>跨区通行占比 18%</h3>
+          <p>每日约 18% 的通行行为发生在四区与三区之间，说明两区人员流动频繁，统一码的价值在跨区场景中更突出。</p>
+        </article>
+        <article class="card">
+          <h3>访客平均停留 2.4 小时</h3>
+          <p>访客在四区与三区的平均停留时长约 2.4 小时，限时访客码按 4 小时发放，兼顾接待灵活性与安全冗余。</p>
+        </article>
+        <article class="card">
+          <h3>异常拦截率 0.7%</h3>
+          <p>权限过期、跨时段进入与信息不匹配构成主要异常来源，一码四区三区三区的实时提示让现场处理更从容。</p>
+        </article>
+        <article class="card">
+          <h3>停车平均周转 46 分钟</h3>
+          <p>四区地库周转较快，三区地面停车场停留更久，统一识别后两区的车流调度可以更精细地分配出入口资源。</p>
+        </article>
+        <article class="card">
+          <h3>节能联动节省 11% 照明能耗</h3>
+          <p>基于通行数据调节公共区域照明，四区与三区在非高峰时段的照明能耗下降约 11%，且未影响通行体验。</p>
+        </article>
+        <article class="card">
+          <h3>权限到期提醒触达率 96%</h3>
+          <p>提前 7 天推送权限到期提醒，四区与三区的人员续期办理更及时，减少了现场临时授权的比例。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="fqTitle">
+    <div class="container">
+      <span class="eyebrow">常见问答</span>
+      <h2 class="section-title" id="fqTitle">关于一码四区三区三区的常见问题</h2>
+      <p class="section-sub">整理四区与三区运营方最常询问的六个问题，点击问题即可展开查看。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">一码四区三区三区是否需要更换现有闸机？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>多数情况下无需整体更换。方案支持对接主流闸机与读头协议，通过统一码服务完成适配；对于年代较久的设备，可采用边缘网关方式接入，降低改造成本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">四区与三区可以设置不同的权限规则吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。一码四区三区三区采用统一底座加分区分治的模型，四区与三区各自维护权限策略，跨区通行时由统一校验引擎按目标区域规则判定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">访客码的有效期如何控制？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>访客码按邀请时段生成，默认有效期 4 小时，可延长或提前失效。访客离场后码立即作废，四区与三区的通道权限同步回收。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">通行数据是否会跨区共享？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>数据按权限分层共享。运营方可在聚合层面查看四区与三区的通行趋势，个人明细则按管理角色与最小必要原则受控访问。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">系统故障时如何保障通行？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>读头端支持离线核验缓存，短时断网仍可通行并补传记录；同时保留人工核验通道，由值守人员按应急预案处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何开始部署一码四区三区三区方案？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>通常从四区的一个楼栋与三区的一个区域做试点，验证通行效率与权限模型后，再逐步扩展到两区其余出入口，降低上线风险。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">让一码四区三区三区成为园区的通行底座</h2>
+        <p>从四区到三区，从人员到车辆，从访客到能耗，一套统一的数字码体系即可支撑多园区协同运营。欢迎与运营团队进一步交流部署路径。</p>
+        <button class="btn btn-primary" id="ctaBtn" type="button">获取方案说明</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>一码四区三区三区</h3>
+        <p style="font-size:.87rem;line-height:1.8">专注多园区协同的智慧通行管理方案，以统一数字码连接四区与三区的门禁、访客、停车与能耗场景，让通行更顺畅、管理更清晰。</p>
+      </div>
+      <div>
+        <h3>方案导航</h3>
+        <ul>
+          <li><a href="#overview">方案概览</a></li>
+          <li><a href="#solution">核心能力</a></li>
+          <li><a href="#flow">通行流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>园区内容</h3>
+        <ul>
+          <li><a href="#scene">园区场景</a></li>
+          <li><a href="#news">园区动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>四区通行服务中心</li>
+          <li>三区运营协同窗口</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一码四区三区三区数字通行中心 · 保留所有权利</span>
+      <span>关键词：一码四区三区三区 · 智慧园区 · 一码通行</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">获取方案说明</h3>
+    <p>一码四区三区三区方案说明涵盖四区与三区的权限模型、访客流程、停车联动与能耗策略，可按园区规模提供部署建议。</p>
+    <p>如需进一步沟通，可联系四区通行服务中心或三区运营协同窗口，我们会根据现有闸机与网络条件给出分阶段实施路径。</p>
+    <button class="close-btn" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.solution-item');
+  var filterTip = document.getElementById('filterTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-filter');
+      var shown = 0;
+      items.forEach(function(item){
+        var match = (cat === 'all' || item.getAttribute('data-cat') === cat);
+        item.classList.toggle('hide', !match);
+        if(match) shown++;
+      });
+      filterTip.textContent = '当前展示 ' + shown + ' 个能力模块。';
+    });
+  });
+
+  /* 资讯搜索 */
+  var searchInput = document.getElementById('newsSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var total = newsItems.length;
+
+  function doSearch(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    newsItems.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      item.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    if(q){
+      searchTip.textContent = shown > 0
+        ? '找到 ' + shown + ' 条与“' + searchInput.value.trim() + '”相关的资讯。'
+        : '未找到与“' + searchInput.value.trim() + '”相关的资讯，可尝试“四区”“访客”“停车”。';
+    }else{
+      searchTip.textContent = '共 ' + total + ' 条资讯，输入关键词可实时过滤。';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var ctaBtn = document.getElementById('ctaBtn');
+  function openModal(){ modalMask.classList.add('show'); modalClose.focus(); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  ctaBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 卡片键盘可达 */
+  document.querySelectorAll('.card').forEach(function(card){
+    card.setAttribute('tabindex','0');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "一码四区三区三区数字通行中心",
+  "alternateName": "一码四区三区三区",
+  "url": "https://www.yima-siqusanqu.example.com/",
+  "description": "面向多园区协同的智慧通行管理方案，以统一数字码连接四区与三区的门禁、访客、停车与能耗场景。",
+  "keywords": "一码四区三区三区,智慧园区,一码通行,园区门禁,数字园区,访客管理",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "通行服务咨询",
+    "areaServed": "CN",
+    "availableLanguage": "zh-CN"
+  },
+  "knowsAbout": [
+    "一码通行",
+    "四区门禁管理",
+    "三区权限分级",
+    "访客一码邀请",
+    "园区停车联动"
+  ]
+}
+</script>
+
+</body>
+</html>
